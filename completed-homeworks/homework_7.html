@@ -1,0 +1,76 @@
+#7.1
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+@media (orientation: landscape) {
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  
+  .card {
+    width: 50%;
+  }
+}
+
+#7.2
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+@media (min-width:1400px) {
+  .home {
+	background-image: url("https://netology-code.github.io/mq-homeworks/adaptive-typography/family-album/img/wedding4.jpg");
+  }
+}
+
+@media (min-width:641px) and (max-width:1399px) {
+  .home {
+	background-image: url("https://netology-code.github.io/mq-homeworks/adaptive-typography/family-album/img/wedding3.jpg");
+  }
+}
+
+@media (max-width:640px) and (orientation: landscape) {
+  .home {
+	background-image: url("https://netology-code.github.io/mq-homeworks/adaptive-typography/family-album/img/wedding2.jpg");
+  }
+}
+
+@media (max-width:640px) and (orientation: portrait) {
+  .home {
+	background-image: url("https://netology-code.github.io/mq-homeworks/adaptive-typography/family-album/img/wedding1.jpg");
+  }
+}
+
+#7.3
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+h1 {
+  font-size: 3rem;
+}
+
+h2 {
+  font-size: 2.5rem;
+  margin-top: 3rem;
+  margin-bottom: 2rem;
+}
+
+p {
+  font-size: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 62.5%;
+  }
+}
+
+@media (max-width: 767px) {
+  html {
+    font-size: 50%;
+  }
+}

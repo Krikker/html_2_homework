@@ -1,0 +1,151 @@
+#9.1
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+@media (max-width: 960px) {
+  .aside__menu {
+    display: none;
+  }
+}
+
+@media (min-width: 961px) {
+  aside {
+    flex: 0 0 320px;
+    margin-right: 40px;
+  }
+  
+  .page {
+    display: flex;
+    flex-direction: row-reverse;
+  }
+  
+  .content {
+    flex: 1;
+  }
+}
+
+#9.2
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<div class="courses">
+	<article class="course">
+		<picture class="course__preview">
+      <source srcset="https://netology-code.github.io/mq-homeworks/adaptive-images/course-list/img/front-end-mobile.jpg" media="(max-width:640px)">
+      <source srcset="https://netology-code.github.io/mq-homeworks/adaptive-images/course-list/img/front-end-desktop.jpg" media="(min-width:641px)">
+			<img class="course__img" src="https://netology-code.github.io/mq-homeworks/adaptive-images/course-list/img/front-end-desktop.jpg" alt="Логотип для курса Frontend-разработчик">
+		</picture>
+		<div class="course__info">
+			<h3 class="course__name">Профессия frontend-разработчик</h3>
+			<div class="course__description">
+				<p>
+					Освойте одну из самых востребованных профессий на сегодняшний день. Добавьте в свой арсенал три самые популярные технологии: HTML, CSS и JavaScript и создавайте сайты и интерактивные веб-приложения, доступные на большинстве платформ.
+				</p>
+			</div>
+		</div>		
+	</article>
+	<article class="course">
+		<picture class="course__preview">
+      <source srcset="https://netology-code.github.io/mq-homeworks/adaptive-images/course-list/img/fullstack-designer-mobile.jpg" media="(max-width:640px)">
+      <source srcset="https://netology-code.github.io/mq-homeworks/adaptive-images/course-list/img/fullstack-designer-desktop.jpg" media="(min-width:641px)">
+			<img class="course__img" src="https://netology-code.github.io/mq-homeworks/adaptive-images/course-list/img/fullstack-designer-desktop.jpg" alt="Логотип для курса Fullstack-дизайнер">
+		</picture>
+		<div class="course__info">
+			<h3 class="course__name">Профессия fullstack дизайнер</h3>
+			<div class="course__description">
+				<p>
+					Fullstack-дизайнер способен самостоятельно разработать концепцию проекта и выполнить всю работу по её воплощению: создать прототипы, разработать дизайн, нарисовать все компоненты и сверстать их, используя HTML и CSS, а также курировать работу разработчиков по интеграции интерфейсов в приложение.
+				</p>
+			</div>
+		</div>		
+	</article>
+	<article class="course">
+		<picture class="course__preview">
+      <source srcset="https://netology-code.github.io/mq-homeworks/adaptive-images/course-list/img/web-developer-mobile.jpg" media="(max-width:640px)">
+      <source srcset="https://netology-code.github.io/mq-homeworks/adaptive-images/course-list/img/web-developer-desktop.jpg" media="(min-width:641px)">
+			<img class="course__img" src="https://netology-code.github.io/mq-homeworks/adaptive-images/course-list/img/web-developer-desktop.jpg" alt="Логотип для курса Веб-разработчик">
+		</picture>
+		<div class="course__info">
+			<h3 class="course__name">Профессия веб-разработчик</h3>
+			<div class="course__description">
+				<p>
+					Станьте универсальным специалистом, имеющим в своём арсенале два языка программирования: JavaScript и PHP, и способным самостоятельно создать современный интерактивный сайт по техническому заданию и дизайн-макету.
+				</p>
+			</div>
+		</div>		
+	</article>	
+</div>
+
+#9.3
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 479px) {
+  .card {
+    width: 100%;
+  }
+}
+
+@media (min-width: 480px) and (max-width: 640px) {
+  .card {
+    width: 50%;
+  }
+
+  .card:nth-child(3n+3) {
+    width: 100%;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 960px) {
+  .card {
+    width: 50%;
+  }
+
+  .card:nth-child(5n + 3),
+  .card:nth-child(5n + 4),
+  .card:nth-child(5n + 5) {
+    width: 33%;
+  }
+}
+
+@media (min-width: 961px) and (max-width: 1280px) {
+  .card {
+    width: 25%;
+  }
+
+  .card:nth-child(5),
+  .card:nth-child(6),
+  .card:nth-child(11),
+  .card:nth-child(12) {
+    width: 50%;
+  }
+}
+
+@media (min-width: 1281px) {
+  .card {
+    width: 20%;
+  }
+
+  .card:nth-child(8n + 6),
+  .card:nth-child(8n + 7),
+  .card:nth-child(8n + 8) {
+    width: 33%;
+  }
+
+  .card:nth-child(8n + 6),
+  .card:nth-child(8n + 7),
+  .card:nth-child(8n + 8) {
+    width: 33%;
+  }
+
+  .card:nth-last-child(-n + 4) {
+    width: 25%;
+  }
+}

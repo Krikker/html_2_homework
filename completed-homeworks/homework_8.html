@@ -1,0 +1,122 @@
+#8.1
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+.welcome {
+  position: relative;
+  color: #ffffff;
+  min-height: 100vh;
+  
+  background-image: url('https://netology-code.github.io/mq-homeworks/breakpoints/coming-soon/img/man-full.jpg');
+  background-repeat: no-repeat;
+  background-position: center 50%;
+  background-color: #000000;
+  background-size: cover;
+}
+
+@media (max-width: 1023px) {
+
+  .container {
+    padding-top: 10vh;
+    padding-bottom: 10vh;
+  }
+}
+
+@media (min-width: 1024px) {
+  .welcome__info {
+    padding-left: 35vh;
+    max-width: 700px;
+  } 
+}
+
+#8.2
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<div class="container">
+  <section class="section">
+    <header class="section__header">
+      <span class="section__description">What I do</span>
+      <h2 class="title section__title">My Services</h2>
+    </header>
+    <div class="section__body">
+      <article class="post">
+        <div class="post__previewbox">
+          <img src="https://netology-code.github.io/mq-homeworks/breakpoints/services-retina/img/wedding.jpg" srcset="https://netology-code.github.io/mq-homeworks/breakpoints/services-retina/img/wedding.jpg 1x, https://netology-code.github.io/mq-homeworks/breakpoints/services-retina/img/wedding-retina.jpg 2x" class="post__preview" alt="Preview for Wedding Photography">
+        </div>
+        <div class="post__content">
+          <h3 class="title post__name">Wedding Photography</h3>
+        </div>
+      </article>
+      <article class="post">
+        <div class="post__previewbox">
+          <img src="https://netology-code.github.io/mq-homeworks/breakpoints/services-retina/img/portrait.jpg" srcset="https://netology-code.github.io/mq-homeworks/breakpoints/services-retina/img/portrait.jpg 1x, https://netology-code.github.io/mq-homeworks/breakpoints/services-retina/img/portrait-retina.jpg 2x" class="post__preview" alt="Preview for Portrait Photography">
+        </div>
+        <div class="post__content">
+          <h3 class="title post__name">Portrait Photography</h3>
+        </div>
+      </article>
+      <article class="post">
+        <div class="post__previewbox">
+          <img src="https://netology-code.github.io/mq-homeworks/breakpoints/services-retina/img/family.jpg" srcset="https://netology-code.github.io/mq-homeworks/breakpoints/services-retina/img/family.jpg 1x, https://netology-code.github.io/mq-homeworks/breakpoints/services-retina/img/family-retina.jpg 2x" class="post__preview" alt="Preview for Love Story">
+        </div>
+        <div class="post__content">
+          <h3 class="title post__name">Families Photography</h3>
+        </div>
+      </article>
+      <article class="post">
+        <div class="post__previewbox">
+          <img src="https://netology-code.github.io/mq-homeworks/breakpoints/services-retina/img/children.jpg" srcset="https://netology-code.github.io/mq-homeworks/breakpoints/services-retina/img/children.jpg 1x, https://netology-code.github.io/mq-homeworks/breakpoints/services-retina/img/children-retina.jpg 2x" class="post__preview" alt="Preview for Children">
+        </div>
+        <div class="post__content">
+          <h3 class="title post__name">Children Photography</h3>
+        </div>
+      </article>
+    </div>
+  </section>  
+</div>
+
+#8.3
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+.container {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+@media (max-width: 479px) {
+  .card {
+    width: 100%;
+    font-size: 20px;
+  }
+}
+
+@media (min-width: 480px) and (max-width: 959px) {
+  .card {
+    width: 50%;
+    font-size: 19px;
+  }
+}
+
+@media (min-width: 960px) and (max-width: 1299px) {
+  .card {
+    width: 25%;
+    font-size: 17px;
+  }
+}
+
+@media (min-width: 1300px) {
+  .container {
+    max-width: 1920px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  
+  .card {
+    width: 20%;
+    font-size: 16px;
+  }
+}

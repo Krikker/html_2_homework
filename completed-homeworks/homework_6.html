@@ -1,0 +1,111 @@
+#6.1
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+@media (min-width:768px) and (max-width:1300px) {
+  .profile {
+    background-color: #481bae;
+  }
+  
+  .profile__preview {
+    width: 140px;
+    height: 140px;
+    border: 5px solid #ffffff;
+    border-radius: 100px;
+  }
+}
+
+@media (max-width:767px), (min-width:1301px) {
+  .profile__preview:before {
+    content: "";
+    display: block;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0.7;
+    background-color: #481bae;
+  }
+}
+
+#6.2
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+.logo {
+	width: 18em;
+	margin-bottom: 2em;
+}
+
+.header__slogan {
+	font-size: 3em;
+}
+
+@media (min-width:1301px) {
+  .header {
+	font-size: 16px;
+	background-color: #4e4646;
+	background-image: url("https://netology-code.github.io/mq-homeworks/adaptive-layout/welcome-block/img/netology_1900.jpg");		
+  }
+}
+
+@media (min-width:641px) and (max-width:1300px) {
+  .header {
+    font-size: 12px;
+    background-image: url("https://netology-code.github.io/mq-homeworks/adaptive-layout/welcome-block/img/netology_1200.jpg");
+  }
+}
+
+@media (max-width:640px) {
+  .header {
+    font-size: 8px;
+    background-image: url("https://netology-code.github.io/mq-homeworks/adaptive-layout/welcome-block/img/netology_600.jpg");
+  }
+}
+
+#6.3
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+.products {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.product {
+  box-sizing: border-box;
+  padding: 1.5em;
+  font-size: 16px;
+}
+
+@media (min-width:1301px) {
+  .product {
+    width: 20%;
+  }
+}
+
+@media (min-width:960px) and (max-width:1300px) {
+  .product {
+    width: 25%;
+  }
+}
+
+@media (min-width:768px) and (max-width:959px) {
+  .product {
+    width: 33%;
+  }
+}
+
+@media (min-width:376px) and (max-width:767px) {
+  .product {
+    width: 50%;
+  }
+}
+
+@media (max-width:375px) {
+  .product {
+    width: 100%;
+  }
+}

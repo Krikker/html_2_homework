@@ -1,0 +1,76 @@
+#2.1
+.container {
+    box-sizing: border-box;
+    width: 70%;
+    min-width: 768px;
+    max-width: 1300px;
+    padding: 15px 10px;
+  }
+  
+  .card {
+    box-sizing: border-box;
+    width: calc((100% - 20px) / 2);
+    padding: 30px 20px;
+    border: 1px solid #d5d4d4;
+    margin-bottom: 20px;
+  }
+  
+  .card:nth-child(even) {
+    margin-left: 10px;
+  }
+  
+  .card:nth-child(odd) {
+    margin-right: 10px;
+  }
+
+#2.2
+.container {
+    width: 100%;
+    max-width: 1920px;
+  }
+  
+  .poster {
+    max-width: 100%;
+  }
+
+#2.3
+<div class="container">
+    <div class="card">
+      <img class="card__avatar" src="https://netology-code.github.io/mq-homeworks/fluid-images/phone-book/img/unkle-stan.jpeg" alt="Фотография Дяди Стэна">
+      <div class="card__content">
+        <h3 class="card__name">Дядя Стэн</h3>
+        <a href="tel:+61 1900 654 321" class="card__contact">+61 1900 654 321</a>
+        <a href="mailto:uncleAcidicStan@gmail.com?subject=Люблю Гравити Фолз!" class="card__contact">uncleAcidicStan@gmail.com</a>
+      </div>
+    </div>
+    <div class="card">
+      <img class="card__avatar" src="https://netology-code.github.io/mq-homeworks/fluid-images/phone-book/img/wendy.jpeg" alt="Фотография Вэнди">
+      <div class="card__content">
+        <h3 class="card__name">Вэнди</h3>
+        <a href="tel:+1-306-555-0143" class="card__contact">+1-306-555-0143</a>
+        <a href="mailto:wendyRoyal@gmail.com?subject=Люблю Гравити Фолз!" class="card__contact">wendyRoyal@gmail.com</a>
+      </div>
+    </div>
+    <div class="card">
+      <img class="card__avatar" src="https://netology-code.github.io/mq-homeworks/fluid-images/phone-book/img/mabel.jpeg" alt="Фотография Мейбл">
+      <div class="card__content">
+        <h3 class="card__name">Мейбл</h3>
+        <a href="tel:+1-506-555-0142" class="card__contact">+1-506-555-0142</a>
+        <a href="mailto:mabelZonked@gmail.com?subject=Люблю Гравити Фолз!" class="card__contact">mabelZonked@gmail.com</a>
+      </div>
+    </div>
+    <div class="card">
+      <img class="card__avatar" src="https://netology-code.github.io/mq-homeworks/fluid-images/phone-book/img/dipper.jpeg" alt="Фотография Диппера">
+      <div class="card__content">
+        <h3 class="card__name">Диппер</h3>
+        <a href="tel:+1-613-555-0166" class="card__contact">+1-613-555-0166</a>
+        <a href="mailto:dipperEarsplitting@gmail.com?subject=Люблю Гравити Фолз!" class="card__contact">dipperEarsplitting@gmail.com</a>
+      </div>
+    </div>
+  </div>
+
+  .card__contact {
+    display: block;
+    text-decoration: none;
+    color: #000;
+  }
